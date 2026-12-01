@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # ⬛ Three Cube
 This project is my foray into the world of WebGL and the 3D Web. Check it out live on [GitHub Pages](https://noltron000.github.io/three-cube/)
 
